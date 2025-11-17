@@ -1,0 +1,4 @@
+# requirements.txt
+pandas==2.3.0
+numpy
+# add other dependencies you need for your project
